@@ -1,0 +1,68 @@
+[gd_scene format=3 uid="uid://uil4384aul4a"]
+
+[ext_resource type="PackedScene" uid="uid://b0gm3xa6ae807" path="res://Escenas/player.tscn" id="1_0bm41"]
+[ext_resource type="Texture2D" uid="uid://gm3dvfrkhsge" path="res://Assets/bosque.png" id="1_obr3f"]
+[ext_resource type="PackedScene" uid="uid://cak3ebalp8qtk" path="res://Escenas/spawner.tscn" id="3_3418m"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_5g6uq"]
+size = Vector2(14, 186)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_obr3f"]
+size = Vector2(339, 20)
+
+[node name="Game" type="Node" unique_id=1343325875]
+
+[node name="Bosque" type="Sprite2D" parent="." unique_id=1684553450]
+position = Vector2(160, 90)
+scale = Vector2(0.24999999, 0.25)
+texture = ExtResource("1_obr3f")
+
+[node name="Player" parent="." unique_id=493752624 instance=ExtResource("1_0bm41")]
+position = Vector2(158, 159)
+
+[node name="CajaDeColision" type="Node2D" parent="." unique_id=1962072310]
+
+[node name="StaticBody2D3" type="StaticBody2D" parent="CajaDeColision" unique_id=415384025]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CajaDeColision/StaticBody2D3" unique_id=2076465951]
+position = Vector2(323, 84)
+shape = SubResource("RectangleShape2D_5g6uq")
+
+[node name="StaticBody2D2" type="StaticBody2D" parent="CajaDeColision" unique_id=724382493]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CajaDeColision/StaticBody2D2" unique_id=1650124811]
+position = Vector2(-1, 83)
+shape = SubResource("RectangleShape2D_5g6uq")
+
+[node name="StaticBody2D" type="StaticBody2D" parent="CajaDeColision" unique_id=1191308629]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CajaDeColision/StaticBody2D" unique_id=1658434437]
+position = Vector2(161, 170)
+shape = SubResource("RectangleShape2D_obr3f")
+
+[node name="StaticBody2D4" type="StaticBody2D" parent="CajaDeColision" unique_id=78676856]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CajaDeColision/StaticBody2D4" unique_id=910982092]
+position = Vector2(160, -3)
+shape = SubResource("RectangleShape2D_obr3f")
+
+[node name="Spawner" parent="." unique_id=250255618 instance=ExtResource("3_3418m")]
+position = Vector2(280, 37)
+
+[node name="Spawner2" parent="." unique_id=2036944633 instance=ExtResource("3_3418m")]
+position = Vector2(238, 37)
+
+[node name="Spawner3" parent="." unique_id=1372560920 instance=ExtResource("3_3418m")]
+position = Vector2(189, 38)
+
+[node name="Spawner4" parent="." unique_id=354675407 instance=ExtResource("3_3418m")]
+position = Vector2(141, 38)
+
+[node name="Spawner5" parent="." unique_id=390499415 instance=ExtResource("3_3418m")]
+position = Vector2(102, 38)
+
+[node name="Spawner6" parent="." unique_id=330328375 instance=ExtResource("3_3418m")]
+position = Vector2(63, 38)
+
+[node name="Spawner7" parent="." unique_id=1433699992 instance=ExtResource("3_3418m")]
+position = Vector2(63, 38)

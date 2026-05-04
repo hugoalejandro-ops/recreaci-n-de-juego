@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://dvgy63dir82gd"]
+
+[ext_resource type="Script" uid="uid://bl5g2ui4qiwq5" path="res://Escenas/coleccionable.gd" id="1_4i7kk"]
+[ext_resource type="Texture2D" uid="uid://c7rde4hex70an" path="res://Assets/manzana.png" id="1_haf51"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_4i7kk"]
+size = Vector2(12, 14)
+
+[node name="Coleccionable" type="Area2D" unique_id=632162439]
+script = ExtResource("1_4i7kk")
+
+[node name="Sprite" type="Sprite2D" parent="." unique_id=2040632436]
+texture_filter = 1
+position = Vector2(-1, -4)
+scale = Vector2(0.2, 0.2)
+texture = ExtResource("1_haf51")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1192814482]
+position = Vector2(-1, -4)
+shape = SubResource("RectangleShape2D_4i7kk")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
